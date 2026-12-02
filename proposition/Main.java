@@ -1,4 +1,18 @@
+/**
+ * Programme de démonstration de l'application de gestion de bibliothèque.
+ *
+ * <p>Il crée une {@link Bibliotheque}, y ajoute différents types de documents
+ * ({@link Livre}, {@link Revue}, {@link Dictionnaire}), puis teste le
+ * catalogue, l'emprunt, la réservation, la gestion d'exception et la
+ * suppression.</p>
+ */
 public class Main {
+
+    /**
+     * Point d'entrée du programme.
+     *
+     * @param args arguments de la ligne de commande (non utilisés)
+     */
     public static void main(String[] args) {
         Bibliotheque biblio = new Bibliotheque();
 
